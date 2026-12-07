@@ -1,0 +1,21 @@
+wwwroot\Content\.gitignore
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\favicon.ico
+wwwroot\index.html
+wwwroot\js\decode.js
+wwwroot\js\decode.min.js
+wwwroot\js\micProcessor.js
+wwwroot\js\streamProcessor2.js
+wwwroot\kni.png
+wwwroot\Content\GameFont.xnb
+C:\Web Game SQ1\NeonDodge\NeonDodge\NeonDodge.Browser\wwwroot\css\app.css
+C:\Web Game SQ1\NeonDodge\NeonDodge\NeonDodge.Browser\wwwroot\css\bootstrap\bootstrap.min.css
+C:\Web Game SQ1\NeonDodge\NeonDodge\NeonDodge.Browser\wwwroot\css\bootstrap\bootstrap.min.css.map
+C:\Web Game SQ1\NeonDodge\NeonDodge\NeonDodge.Browser\wwwroot\favicon.ico
+C:\Web Game SQ1\NeonDodge\NeonDodge\NeonDodge.Browser\wwwroot\index.html
+C:\Web Game SQ1\NeonDodge\NeonDodge\NeonDodge.Browser\wwwroot\js\decode.js
+C:\Web Game SQ1\NeonDodge\NeonDodge\NeonDodge.Browser\wwwroot\js\decode.min.js
+C:\Web Game SQ1\NeonDodge\NeonDodge\NeonDodge.Browser\wwwroot\js\micProcessor.js
+C:\Web Game SQ1\NeonDodge\NeonDodge\NeonDodge.Browser\wwwroot\js\streamProcessor2.js
