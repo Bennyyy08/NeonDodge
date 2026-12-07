@@ -61,6 +61,10 @@
   </ItemGroup>
 
   <ItemGroup>
+    <None Update=".tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>.txt</LastGenOutput>
+    </None>
     <None Update="Content\GameFont.txt">
       <DesignTime>True</DesignTime>
       <AutoGen>True</AutoGen>

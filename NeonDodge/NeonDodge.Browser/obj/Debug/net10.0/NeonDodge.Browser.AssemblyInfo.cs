@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NeonDodge_Browser")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fefe9c6a1b6d4377262320142435bd7925609f3e")]
 [assembly: System.Reflection.AssemblyProductAttribute("NeonDodge_Browser")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NeonDodge_Browser")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
